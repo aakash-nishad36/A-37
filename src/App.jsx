@@ -19,6 +19,8 @@ import{ErrorBoundary} from 'react-error-boundary'
 import ReducerExample from './Components/ReducerExample'
 import Memoization from './Components/Memoization'
 import ProductDetails from './Components/ProductDetails'
+import Notfound from './Components/Notfound'
+
 // import './App.css'
 
   function ErrorFallback(){
